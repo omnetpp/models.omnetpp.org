@@ -1,7 +1,7 @@
 inet.xml
 inet-4.7.0.xml
 inet-4.5.4.xml
-simu5g-1.8.0.xml
+simu5g-1.9.0.xml
 flora-1.1.0.xml
 veins-5.3.1.xml
 inbaversim-0.3.0.xml

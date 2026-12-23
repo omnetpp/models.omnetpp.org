@@ -1,9 +1,9 @@
-<project name="simu5g-1.8.0"
-         version="1.8.0"
+<project name="simu5g-1.9.0"
+         version="1.9.0"
          title="Simu5G"
          short-description="A Simulator for 5G Networks"
          long-description="Simu5G is a simulator for 5G New Radio networks based on OMNeT++ and INET."
-         distribution-url="https://github.com/Unipisa/Simu5G/releases/download/v1.8.0/simu5g-1.8.0-src.tgz"
+         distribution-url="https://github.com/Unipisa/Simu5G/releases/download/v1.9.0/simu5g-1.9.0-src.tgz"
          >
     <project-references names="inet-4.7.0" />
     <active-config name="gcc-debug" />
